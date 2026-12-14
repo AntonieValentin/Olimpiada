@@ -10,6 +10,10 @@
 
   Combinatorica, Principiul includerii si excluderii, Programare dinamica
 
+- [joc](https://kilonova.ro/problems/4573) (InfoCNFB 2026 Juniori)
+  
+  Teoria Jocurilor, Maxime partiale
+  
   ---
   Alte link-uri:
   - [pinball](https://cdn.sepi.ro/oni2026/ONI/gimnaziu/6/enunt/6-pinball.pdf) (SEPI)
